@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffd9e8">
+<title>His Efforts!! 🥺❤️</title>
+<style>
+:root{--pink:#e94d7e;--deep:#b92e60;--pale:#fff8fb;--ink:#493440}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:linear-gradient(145deg,#fff7fb,#ffe1ed 55%,#ffd1e3);color:var(--ink);font-family:Georgia,"Times New Roman",serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(#f39abd 1px,transparent 1px);background-size:27px 27px}
+.app{position:relative;z-index:1;width:min(100%,520px);min-height:100svh;margin:auto;padding:18px 18px 28px;display:flex;flex-direction:column}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:3px 0 22px}
+.brand{font-weight:bold;font-size:18px;text-shadow:1px 1px #fff}
+.progress{display:flex;gap:5px;align-items:center}
+.dot{width:7px;height:7px;border-radius:10px;background:#f5b5cc;transition:.25s}
+.dot.active{width:20px;background:var(--pink)}
+.page{display:none;flex:1;align-items:center;justify-content:center;text-align:center;animation:appear .45s ease both}
+.page.active{display:flex}
+.content{width:100%}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+h1{font-size:clamp(27px,7vw,36px);font-style:italic;color:var(--pink);margin:10px 0 18px}
+h2{font-size:20px;color:var(--deep);margin:12px 0}
+p{font-size:17px;line-height:1.65;margin:12px 0}
+.sub{font-size:13px;letter-spacing:2px;color:#c94c78;font-weight:bold;text-transform:uppercase}
+.card{background:#fffdfb;border:1px solid #f7d3e0;border-radius:18px;padding:20px 17px;box-shadow:0 12px 30px #c45b7b1c}
+.btn{border:0;border-radius:30px;padding:12px 22px;margin:7px 4px;background:linear-gradient(135deg,#f16b96,#d93c70);color:white;font-weight:bold;font-size:14px;box-shadow:0 5px 14px #c8467540;cursor:pointer}
+.btn.secondary{background:#fff;color:#a64b6c;border:1px solid #f2bfd1;box-shadow:none}
+.bear{font-family:system-ui;font-size:64px;line-height:1.2;filter:drop-shadow(0 5px 5px #eaa5bd55);margin:6px}
+.heart{font-size:32px;display:inline-block;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.16)}}
+.letter{background:#fff8e8;border:1px solid #ead9b0;border-radius:13px;padding:24px 20px;color:#77664f;box-shadow:0 10px 24px #9b6a3220;font-style:italic}
+.envelope{width:210px;height:140px;margin:26px auto 14px;position:relative;cursor:pointer;filter:drop-shadow(0 8px 7px #9d6b4c30)}
+.env-back{position:absolute;inset:0;background:#fff9e9;border:2px solid #d9b86e;border-radius:7px}
+.env-flap{position:absolute;top:0;left:0;width:0;height:0;border-left:105px solid transparent;border-right:105px solid transparent;border-top:85px solid #f2dfa9;transform-origin:top;transition:transform .6s;z-index:2}
+.env-front{position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#e8ca83 50%,transparent 51%),linear-gradient(35deg,transparent 49%,#e8ca83 50%,transparent 51%);z-index:3}
+.envelope.open .env-flap{transform:rotateX(180deg)}
+.meter-card{background:white;border-radius:22px;padding:24px 18px;box-shadow:0 10px 30px #c45b7b25}
+.meter-track{height:12px;background:#f8d4e1;border-radius:20px;overflow:hidden;margin:18px 0}
+.meter-fill{height:100%;width:60%;background:linear-gradient(90deg,#f16b96,#c92f68);transition:width .3s}
+.tap-heart{font-size:50px;border:0;background:none;cursor:pointer;animation:pulse 1.3s infinite}
+#portrait{width:100%;height:min(65svh,620px);min-height:340px;display:block}
+.small{font:13px system-ui;color:#9b7182}
+.footer{font:12px system-ui;color:#b77a91;text-align:center;margin-top:18px}
+.hidden{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top"><div class="brand">His efforts!! 🥺❤️</div><div class="progress" id="progress"></div></header>
+
+<section class="page active" data-page="0"><div class="content">
+<div class="bear">💗</div><div class="sub">A little message from my heart</div>
+<h1>I Messed Up, Bubu 🥺</h1>
+<p>But I'm ready to make it right. I may not always find the perfect words, but every word here comes from my heart.</p>
+<button class="btn" id="musicBtn">Listen to my heart 🎶</button><br>
+<button class="btn" onclick="go(1)">Open my heart 💌</button>
+<p class="small">A little original melody will play when you press the music button.</p>
+</div></section>
+
+<section class="page" data-page="1"><div class="content">
+<div class="bear">🐻‍❄️</div><h1>I Know I Hurt You</h1>
+<div class="card"><p>I messed up… and I'm truly sorry for that. I never wanted to make your heart feel heavy. Your feelings matter to me, and I should have been more careful with them. ❤️</p></div>
+<button class="btn secondary" onclick="go(0)">← Back</button><button class="btn" onclick="go(2)">Next →</button>
+</div></section>
+
+<section class="page" data-page="2"><div class="content">
+<div class="bear">🌷</div><h1>I'm Truly Sorry</h1>
+<div class="card"><p>Please forgive me, if and when you're ready. You mean so much to me. I don't expect one message to fix everything; I want to show through my actions that I can learn and do better.</p></div>
+<button class="btn secondary" onclick="go(1)">← Back</button><button class="btn" onclick="go(3)">Next →</button>
+</div></section>
+
+<section class="page" data-page="3"><div class="content">
+<div class="sub">A little letter, sealed with love</div><div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter"><div class="env-back"></div><div class="env-flap"></div><div class="env-front"></div></div>
+<h2>READING IT TO YOU…</h2><p class="small">Tap the envelope to open my letter</p>
+<button class="btn secondary" onclick="go(2)">← Back</button><button class="btn" onclick="go(4)">Next →</button>
+</div></section>
+
+<section class="page" data-page="4"><div class="content">
+<div class="sub">A virtual peace offering ❤️</div>
+<div class="letter"><h2>My Dearest Bubu,</h2>
+<p>I'm really sorry, my love. I accidentally upset the most precious and adorable person in my life — you. 🥺</p>
+<p>Please forgive me, if I hurt you or wasted even a little of your precious time. I promise I don't want to repeat the same mistake. I want to listen better, understand you more, and make you feel respected and valued.</p>
+<p>You don't have to forgive me right away. Take all the time you need. Your happiness matters, always.</p>
+<p>With all my heart,<br>Someone who cares about you ❤️</p></div>
+<button class="btn secondary" onclick="go(3)">← Back</button><button class="btn" onclick="go(5)">Next →</button>
+</div></section>
+
+<section class="page" data-page="5"><div class="content">
+<div class="sub">Forgiveness meter ❤️</div>
+<div class="meter-card"><div class="bear">🐻‍❄️🤎</div><h1 id="meterText">60% — A little hope</h1>
+<div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+<p>Tap the heart if you feel like giving me a little hope. No pressure, okay?</p>
+<button class="tap-heart" id="tapHeart" aria-label="Add a little hope">💗</button>
+<p class="small">This is just a playful meter — your feelings are yours, and there's no pressure.</p></div>
+<button class="btn secondary" onclick="go(4)">← Back</button><button class="btn" onclick="go(6)">Next →</button>
+</div></section>
+
+<section class="page" data-page="6"><div class="content">
+<div class="card"><div class="bear">🐻‍❄️ 🤎</div><div class="sub">A new beginning, only if you want</div><h1>Peace Treaty Signed?</h1>
+<p>Thank you for reading my little letter. I care about you more than these words can explain. I hope we can understand each other better, one day at a time.</p>
+<p>I'll keep learning, listening, and trying. ❤️</p><div class="heart">❤️❤️❤️</div></div>
+<button class="btn secondary" onclick="go(5)">← Back</button><button class="btn" onclick="go(7)">One last surprise ✨</button>
+</div></section>
+
+<section class="page" data-page="7"><div class="content">
+<div class="sub">Made of a thousand little lights</div><h1>A little piece of my heart ❤️</h1>
+<canvas id="portrait" aria-label="Portrait formed from glowing particles"></canvas>
+<p class="small">Every little light comes together to make this picture.</p>
+<button class="btn secondary" onclick="go(6)">← Back</button>
+</div></section>
+<div class="footer">Made with care, just for you 💗</div>
+</div>
+
+<script>
+const pages=[...document.querySelectorAll('.page')], progress=document.getElementById('progress');
+pages.forEach((_,i)=>{const d=document.createElement('span');d.className='dot'+(i===0?' active':'');progress.appendChild(d)});
+function go(n){pages.forEach((p,i)=>p.classList.toggle('active',i===n));[...progress.children].forEach((d,i)=>d.classList.toggle('active',i===n));if(n===7)startParticles();window.scrollTo({top:0,behavior:'smooth'})}
+
+const envelope=document.getElementById('envelope');
+function openEnvelope(){envelope.classList.toggle('open')}
+envelope.addEventListener('click',openEnvelope);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope()}});
+
+let meter=60;
+document.getElementById('tapHeart').addEventListener('click',()=>{meter=Math.min(100,meter+5);document.getElementById('meterFill').style.width=meter+'%';document.getElementById('meterText').textContent=meter+'% — '+(meter===100?'A hopeful little smile':'A little hope')});
+
+// Original, gentle synthesized melody. It is not a commercial/viral recording.
+let audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
+const melody=[261.63,329.63,392,329.63,293.66,349.23,440,349.23,261.63,329.63,392,523.25,440,392,329.63,293.66];
+function playNote(){
+ if(!audioCtx||!musicOn)return;
+ const now=audioCtx.currentTime, freq=melody[noteIndex++%melody.length];
+ const osc=audioCtx.createOscillator(), gain=audioCtx.createGain();
+ osc.type='sine';osc.frequency.value=freq;
+ gain.gain.setValueAtTime(.0001,now);gain.gain.exponentialRampToValueAtTime(.055,now+.04);gain.gain.exponentialRampToValueAtTime(.0001,now+.85);
+ osc.connect(gain);gain.connect(audioCtx.destination);osc.start(now);osc.stop(now+.9);
+}
+document.getElementById('musicBtn').addEventListener('click',async()=>{
+ const b=document.getElementById('musicBtn');
+ if(!audioCtx)audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==='suspended')await audioCtx.resume();
+ musicOn=!musicOn;
+ if(musicOn){playNote();musicTimer=setInterval(playNote,620);b.textContent='Pause the melody ⏸️'}
+ else{clearInterval(musicTimer);b.textContent='Listen to my heart 🎶'}
+});
+
+let particles=[],started=false,raf=0;
+const photo=new Image();photo.src='her-photo.jpg';
+const canvas=document.getElementById('portrait'),ctx=canvas.getContext('2d',{alpha:true});
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function startParticles(){
+ if(started)return;started=true;
+ const rect=canvas.getBoundingClientRect(),w=rect.width,h=rect.height,dpr=Math.min(devicePixelRatio||1,1.5);
+ canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);
+ const off=document.createElement('canvas'),oc=off.getContext('2d',{willReadFrequently:true});
+ photo.onload=()=>build();if(photo.complete&&photo.naturalWidth)build();
+ function build(){
+  const scale=Math.min(w*.82/photo.width,h*.82/photo.height),iw=Math.round(photo.width*scale),ih=Math.round(photo.height*scale);
+  off.width=iw;off.height=ih;oc.drawImage(photo,0,0,iw,ih);
+  const data=oc.getImageData(0,0,iw,ih).data,step=Math.max(4,Math.ceil(Math.sqrt(iw*ih/4600)));
+  for(let y=0;y<ih;y+=step)for(let x=0;x<iw;x+=step){const k=(y*iw+x)*4;if(data[k+3]<100)continue;particles.push({x:Math.random()*w,y:Math.random()*h,tx:(w-iw)/2+x,ty:(h-ih)/2+y,c:`rgb(${data[k]},${data[k+1]},${data[k+2]})`,r:.7+Math.random()*.9,a:Math.random()*6.28})}
+  draw();
+ }
+ function draw(){
+  ctx.clearRect(0,0,w,h);const t=performance.now()/1000;
+  for(const p of particles){if(!reduced){p.x+=(p.tx-p.x)*.065;p.y+=(p.ty-p.y)*.065}
+   ctx.globalAlpha=reduced?1:.78+Math.sin(t*2+p.a)*.22;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}
+  ctx.globalAlpha=1;if(!reduced)raf=requestAnimationFrame(draw);
+ }
+}
+</script>
+</body>
+</html>
